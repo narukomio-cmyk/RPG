@@ -1,0 +1,5 @@
+{
+  "name": "Chronos Survival RPG",
+  "description": "A turn-based RPG where you must survive 10 days, build your character, and defeat the final boss. Features skill systems, equipment shopping, and AI-generated battle flavor.",
+  "requestFramePermissions": []
+}
